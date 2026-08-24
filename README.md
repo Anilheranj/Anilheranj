@@ -62,7 +62,7 @@ I enjoy combining Swiss Design principles with modern web technologies to create
 ## Connect
 
 🌐 Portfolio
-(https://anilheranj.github.io/Anil-portfolio/)
+https://anilheranj.github.io/Anil-portfolio/
 💼 LinkedIn  
 📸 Instagram
 
